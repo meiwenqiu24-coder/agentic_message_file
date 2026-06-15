@@ -1,0 +1,11 @@
+# Keep this repository focused on the current prototype deliverable.
+*
+
+!.gitignore
+!README.md
+!与我相关_IM融合版_v17_历史状态菜单与恢复.html
+
+# Local system files and backup snapshots stay out of version control.
+.DS_Store
+*_备份_*.html
+*备份*.html
